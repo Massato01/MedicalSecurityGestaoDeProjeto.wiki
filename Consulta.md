@@ -61,7 +61,3 @@ Verde - Quanto vai custar e quanto tempo vai levar
 4. Construção
 5. Teste
 6. Entrega
-
-***
-
-PERUANA DO CARALHO
