@@ -1,4 +1,4 @@
-# WeCharge
+# Medical Security
 
 - 🏠 [Home](https://github.com/Massato01/GestaoDeProjeto/wiki)
 - 🦾 [Time](https://github.com/Massato01/GestaoDeProjeto/wiki/Time)
