@@ -18,13 +18,14 @@ Além disso, a abordagem de Engenharia de Software Orientada a Serviços será i
 ## Partes interessadas
 
 ### Equipe
-- Vinicius Alves (Gerente)
-- Carlos Massato
-- Gabriel Nunes
+- Vinicius Alves Pedro (Gerente)
+- Carlos Massato Horibe Chinen
+- Gabriel Nunes Missima
 
 ### Cliente
 
-- Hospitais
+- Funcionários de hospitais
+- Pacientes de hospitais
 
 ### Patrocinador
 
