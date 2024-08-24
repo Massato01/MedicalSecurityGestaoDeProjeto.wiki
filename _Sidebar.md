@@ -1,7 +1,7 @@
 # WeCharge
 
 - 🏠 [Home](https://github.com/Massato01/GestaoDeProjeto/wiki)
-- 🦾 [Time]()
+- 🦾 [Time](https://github.com/Massato01/GestaoDeProjeto/wiki/Time)
 
 ***
 
