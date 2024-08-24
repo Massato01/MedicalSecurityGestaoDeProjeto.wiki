@@ -1,12 +1,11 @@
-# Plataforma de Armazenamento, Consulta e Compartilhamento de Imagens Médicas de Forma Segura e Não Sei o Que Não sei Que lá
+# Plataforma de Armazenamento, Consulta e Compartilhamento de Imagens Médicas de Forma Segura
 
 ## Descrição
+Para o reuso a nível de aplicação, utilizaremos o OpenMRS, uma plataforma open-source usada para gerenciar registros médicos eletrônicos (EMRs) em ambientes de cuidados de saúde, em países em desenvolvimento, para que desenvolvedores e instituições reutilizem e adaptem seus componentes e funcionalidades para diferentes contextos e necessidades médicas. Deste modo, o projeto pode se beneficiar de uma base sólida e testada, economizando tempo e recursos no desenvolvimento de um sistema de EMR personalizado. Além disso, o reuso do OpenMRS permite que a solução se mantenha alinhada com padrões de interoperabilidade e segurança exigidos na área médica.
 
-Com o apareciemento de novas tecnologias na indústria 4.0, novas tecnicas de intrusão são desenvolvidas podendo propagar malwares e outros tipos de ataques hacker nas mais diferentes tecnologias. Com isso, é necessário que hajam novos Sistemas de Detecção de Intrusão (IDS) sob a respectiva demanda. Neste cenário, imagens normais contem 255 opções de cores, enquanto imagens médicas (DICOM) contém 5000 opções de cores para maior precisão nas imagens, ou seja em um pixel tem várias informações, podendo ser removido por alguma invasão sem ser percebido.
+Além disso, poderá ser estudado o reuso do conceito estrutural da plataforma Moodle, que oferece uma base robusta e extensível para a gestão de informações. A nível de componentes, será adotado o serviço de nuvem para o armazenamento das imagens médicas, como o Azure, que proporciona escalabilidade e segurança. No que tange ao reuso a nível de objetos e funções, será empregado o uso de funções de criptografia avançadas, como o AES (Advanced Encryption Standard), para garantir a integridade e confidencialidade das imagens.
 
-O artigo "DICOM Images Have Been Hacked! Now What?" de B. Desjardins, et. al (2019), enfatiza a importância de proteger as imagens DICOM contra ciberatques, considerando suas vulnerabilidades e a crescente ameaça a segurança da informação nos sistemas de saúde.
-
-Assim, este projeto propõe uma nova metodologia de monitoramento e análise de Sistema de Detecção de Intrusão para imagens médicas, a partir do carregamento dessas imagens no Sistema de Comunicação e Arquivamento de Imagens (PACS).
+Além disso, a abordagem de Engenharia de Software Orientada a Serviços será incorporada, promovendo a modularidade e a reutilização de serviços independentes para facilitar a integração e manutenção do sistema. A LPS (Localização de Processos e Serviços) será implementada para otimizar o gerenciamento e a execução de processos críticos no ambiente de armazenamento e compartilhamento de imagens médicas, assegurando eficiência e segurança em todas as operações.
 
 ## Partes interessadas
 
@@ -22,15 +21,3 @@ Assim, este projeto propõe uma nova metodologia de monitoramento e análise de 
 ### Patrocinador
 
 - USP
-
-## Escopo
-
-### Lista de requisitos
-
-- Confidencialidade das imagens médicas
-- Disponibilidade integral do produto
-- Automatização da detecção de intrusão a partir do carregamento das imagens médicas
-
-***
-
-PERUANA DO CARALHO
