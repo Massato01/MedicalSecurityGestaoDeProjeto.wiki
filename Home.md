@@ -1,3 +1,4 @@
-Welcome to the GestaoDeProjeto wiki!
+Esta é a Wiki do trabalho proposto de um Software intitulado "Medical Security"
 
-![taaft com-logo-al-prompt-by-princechauhan-21157011-1712639297-1724511738](https://github.com/user-attachments/assets/b7007967-7a10-4dad-a2f2-258bcccd5708)
+
+![MedicalSecurity_Banner_V1 0](https://github.com/user-attachments/assets/6f0a9cc0-b932-49f6-ba58-b466accf69fb)
