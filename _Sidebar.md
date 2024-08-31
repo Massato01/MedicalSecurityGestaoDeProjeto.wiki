@@ -6,8 +6,8 @@
 ***
 
 - 📋 [Sobre](https://github.com/Massato01/GestaoDeProjeto/wiki/Sobre)
-- 📔 [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 - 🔩 [Pesquisa de Reuso](https://github.com/Massato01/GestaoDeProjeto/wiki/Pesquisa-de-Reuso)
+- 📔 [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 
 ***
 
