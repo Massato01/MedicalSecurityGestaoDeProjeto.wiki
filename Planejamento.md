@@ -12,16 +12,18 @@ H6 | Como técnico hospitalar, eu preciso   verificar, atualizar e corrigir poss
 H7 | Como médico, eu gostaria de fazer   um diagnóstico com base nos arquivos de imagens consultados.
 
 ## Critério de Aceite das Histórias
-H1 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
--- | --
+H1 | 
+-- |
+O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
 O Técnico Hospitalar   acessa o Sistema e vai à sessão de upload de arquivos médicos.
 O Técnico Hospitalar   seleciona a imagem desejada para realizar o upload dela.
 O Sistema processa a   imagem e a criptografa.
 O Sistema armazena   a imagem na nuvem da Azure.
 O Sistema não   obtendo sucesso no carregamento de imagem, é notificado o problema.
 
-H2 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
--- | --
+H2 | 
+-- |
+O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
 O Sistema dá acesso   às seções de atribuição por CPF e o Técnico entra na seção de busca e   associação de arquivos de pacientes.
 O Técnico informa o   CPF do paciente.
 O Sistema encontra o   paciente retornando: nome, idade, telefone e convênio. E solicita a imagem para   associar.
@@ -30,8 +32,9 @@ O Sistema avalia a   veracidade das informações e, caso sejam verossímeis, en
 O Sistema associa a   imagem ao Paciente especificado.
 O sistema não   encontrando o paciente informa que o paciente não existe.
 
-H3 | O Paciente acessa a   sessão de histórico de arquivos médicos do sistema.
--- | --
+H3 | 
+-- |
+O Paciente acessa a   sessão de histórico de arquivos médicos do sistema.
 O Sistema solicita a   chave de acesso única e temporária fornecida durante a associação do exame.
 O Paciente insere o   código da chave de acesso.
 O Sistema valida a   chave de acesso, verificando sua autenticidade e prazo de validade.
@@ -40,8 +43,9 @@ O Paciente pode   visualizar os arquivos, baixar ou compartilhar via link seguro
 O Sistema, ao não   validar a chave de acesso, bloqueia temporariamente o acesso do paciente e   informa o erro.
 O Sistema registra o   acesso ao histórico no log de auditoria.
 
-H4 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
--- | --
+H4 | 
+-- |
+O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
 O Técnico acessa a   sessão de cadastro de pacientes e médicos no sistema.
 O Técnico insere os   dados do paciente (nome, CPF, idade, convênio) ou do médico (nome, CRM,   especialidade).
 O Sistema valida os   dados obrigatórios, como o formato do CPF e do CRM, e confirma o   preenchimento correto.
@@ -49,8 +53,9 @@ O Sistema realiza o   registro dos dados no banco de dados e confirma o sucesso 
 O Sistema gera uma   notificação de erro caso algum dado obrigatório esteja ausente ou inválido.
 O Sistema registra   as alterações e o responsável pelo cadastro no log de auditoria.
 
-H5 | O Médico se autentica   como profissional autorizado, realizando login na plataforma.
--- | --
+H5 | 
+-- |
+O Médico se autentica   como profissional autorizado, realizando login na plataforma.
 O Sistema valida as   credenciais do Médico e seu vínculo com a instituição de saúde.
 O Médico acessa a   sessão de registros médicos de pacientes.
 O Médico insere o   identificador do paciente (CPF, nome ou número do prontuário) para buscar   seus registros médicos.
@@ -61,8 +66,9 @@ O Sistema verifica   as permissões de acesso do Médico, garantindo que apenas 
 O Sistema registra   todos os acessos e visualizações de registros médicos no log de auditoria.
 O Sistema notifica o   Médico caso o paciente solicitado não seja encontrado ou o médico não tenha   permissões suficientes para acessar os registros.
 
-H6 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
--- | --
+H6 | 
+-- |
+O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
 O Técnico acessa a   sessão de gerenciamento de dados de usuários (pacientes e médicos).
 O Técnico pode   buscar usuários pelo CPF, nome ou CRM e visualizar seus dados.
 O Sistema permite ao   Técnico atualizar os dados incorretos (ex.: erro no CPF ou convênio).
@@ -71,8 +77,9 @@ O Sistema armazena   as atualizações no banco de dados e confirma o sucesso da
 O Sistema gera uma   notificação de erro caso as alterações não sejam salvas com sucesso.
 O Sistema registra   as modificações e o responsável pela correção no log de auditoria.
 
-H7 | O Médico se autentica   como profissional autorizado, realizando login na plataforma.
--- | --
+H7 | 
+-- |
+O Médico se autentica   como profissional autorizado, realizando login na plataforma.
 O Sistema valida as   credenciais do Médico e seu vínculo com a instituição de saúde.
 O Médico acessa a   sessão de registros médicos de pacientes.
 O Médico busca os   registros médicos do paciente (CPF, nome ou número do prontuário).
@@ -81,3 +88,14 @@ O Médico seleciona e   visualiza as imagens.
 O Médico insere suas   observações e confirma o diagnóstico.
 O Sistema salva o   diagnóstico no prontuário do paciente.
 O Sistema envia uma   notificação ao paciente sobre a atualização de observação médica sobre a   imagem.
+
+## Requisitos Não Funcionais
+
+ID | Descrição
+-- | --
+RNF1 | Detecção de intrusão   a partir do carregamento das imagens médicas.
+RNF2 | Disponibilidade   integral (24x7) da plataforma.
+RNF3 | Confiabilidade do   conteúdo das imagens médicas na plataforma.
+RNF4 | Criptografia das   imagens médicas carregadas na plataforma, ao padrão de chaves AES, garantindo   privacidade dos dados.
+RNF5 | Integração com o   sistema OpenMRS.
+RNF6 | Integração com o   serviço de nuvem da Azure.
