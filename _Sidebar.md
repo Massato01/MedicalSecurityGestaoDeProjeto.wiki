@@ -7,7 +7,7 @@
 
 - 📋 [Sobre](https://github.com/Massato01/GestaoDeProjeto/wiki/Sobre)
 - 🔩 [Pesquisa de Reuso](https://github.com/Massato01/GestaoDeProjeto/wiki/Pesquisa-de-Reuso)
-- 📔 [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
+- 🖼️ [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 - 📔 [Escopo](https://github.com/Massato01/GestaoDeProjeto/wiki/Escopo)
-- 📔 [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
-- 📔 [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
+- ⛔ [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
+- ⏱️ [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
