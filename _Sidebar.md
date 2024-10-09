@@ -9,3 +9,4 @@
 - 🔩 [Pesquisa de Reuso](https://github.com/Massato01/GestaoDeProjeto/wiki/Pesquisa-de-Reuso)
 - 📔 [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 - 📔 [Escopo](https://github.com/Massato01/GestaoDeProjeto/wiki/Escopo)
+- 📔 [Planejamento](https://github.com/Massato01/GestaoDeProjeto/wiki/Planejamento)
