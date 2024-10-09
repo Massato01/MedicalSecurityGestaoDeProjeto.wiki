@@ -60,3 +60,24 @@ O Médico pode   visualizar, baixar ou compartilhar os registros de forma segura
 O Sistema verifica   as permissões de acesso do Médico, garantindo que apenas pacientes vinculados   ao profissional sejam exibidos.
 O Sistema registra   todos os acessos e visualizações de registros médicos no log de auditoria.
 O Sistema notifica o   Médico caso o paciente solicitado não seja encontrado ou o médico não tenha   permissões suficientes para acessar os registros.
+
+H6 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
+-- | --
+O Técnico acessa a   sessão de gerenciamento de dados de usuários (pacientes e médicos).
+O Técnico pode   buscar usuários pelo CPF, nome ou CRM e visualizar seus dados.
+O Sistema permite ao   Técnico atualizar os dados incorretos (ex.: erro no CPF ou convênio).
+O Sistema valida as   atualizações realizadas, confirmando a correção dos campos obrigatórios.
+O Sistema armazena   as atualizações no banco de dados e confirma o sucesso da operação.
+O Sistema gera uma   notificação de erro caso as alterações não sejam salvas com sucesso.
+O Sistema registra   as modificações e o responsável pela correção no log de auditoria.
+
+H7 | O Médico se autentica   como profissional autorizado, realizando login na plataforma.
+-- | --
+O Sistema valida as   credenciais do Médico e seu vínculo com a instituição de saúde.
+O Médico acessa a   sessão de registros médicos de pacientes.
+O Médico busca os   registros médicos do paciente (CPF, nome ou número do prontuário).
+O Sistema retorna os   registros médicos do paciente, incluindo imagens.
+O Médico seleciona e   visualiza as imagens.
+O Médico insere suas   observações e confirma o diagnóstico.
+O Sistema salva o   diagnóstico no prontuário do paciente.
+O Sistema envia uma   notificação ao paciente sobre a atualização de observação médica sobre a   imagem.
