@@ -1,0 +1,62 @@
+# Atividades do Planejamento do Projeto
+
+## Histórias de Usuário
+ID | Descrição de Histórias
+-- | --
+H1 | Como técnico hospitalar, eu posso fazer o   upload dos exames, laudos e imagens médicas na plataforma.
+H2 | Como técnico hospitalar, eu posso buscar os   pacientes pelo CPF, para associar os exames respectivos do paciente.
+H3 | Como paciente, eu gostaria de acessar meu   histórico de exames, para visualizar minhas imagens e laudos.
+H4 | Como técnico hospitalar, eu gostaria de poder   registrar os dados de pacientes e médicos.
+H5 | Como médico, eu gostaria de ter acesso aos   registros médicos de meus pacientes.
+H6 | Como técnico hospitalar, eu preciso   verificar, atualizar e corrigir possíveis erros nos dados de usuários.
+H7 | Como médico, eu gostaria de fazer   um diagnóstico com base nos arquivos de imagens consultados.
+
+## Critério de Aceite das Histórias
+H1 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
+-- | --
+O Técnico Hospitalar   acessa o Sistema e vai à sessão de upload de arquivos médicos.
+O Técnico Hospitalar   seleciona a imagem desejada para realizar o upload dela.
+O Sistema processa a   imagem e a criptografa.
+O Sistema armazena   a imagem na nuvem da Azure.
+O Sistema não   obtendo sucesso no carregamento de imagem, é notificado o problema.
+
+H2 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
+-- | --
+O Sistema dá acesso   às seções de atribuição por CPF e o Técnico entra na seção de busca e   associação de arquivos de pacientes.
+O Técnico informa o   CPF do paciente.
+O Sistema encontra o   paciente retornando: nome, idade, telefone e convênio. E solicita a imagem para   associar.
+O Técnico seleciona   o arquivo e confirma seu acesso.
+O Sistema avalia a   veracidade das informações e, caso sejam verossímeis, entrega ao Paciente uma   chave de acesso única e temporária.
+O Sistema associa a   imagem ao Paciente especificado.
+O sistema não   encontrando o paciente informa que o paciente não existe.
+
+H3 | O Paciente acessa a   sessão de histórico de arquivos médicos do sistema.
+-- | --
+O Sistema solicita a   chave de acesso única e temporária fornecida durante a associação do exame.
+O Paciente insere o   código da chave de acesso.
+O Sistema valida a   chave de acesso, verificando sua autenticidade e prazo de validade.
+O Sistema exibe os   exames médicos e laudos relacionados ao paciente após a validação.
+O Paciente pode   visualizar os arquivos, baixar ou compartilhar via link seguro.
+O Sistema, ao não   validar a chave de acesso, bloqueia temporariamente o acesso do paciente e   informa o erro.
+O Sistema registra o   acesso ao histórico no log de auditoria.
+
+H4 | O Técnico se autentica   como funcionário responsável pelo gerenciamento da plataforma.
+-- | --
+O Técnico acessa a   sessão de cadastro de pacientes e médicos no sistema.
+O Técnico insere os   dados do paciente (nome, CPF, idade, convênio) ou do médico (nome, CRM,   especialidade).
+O Sistema valida os   dados obrigatórios, como o formato do CPF e do CRM, e confirma o   preenchimento correto.
+O Sistema realiza o   registro dos dados no banco de dados e confirma o sucesso da operação.
+O Sistema gera uma   notificação de erro caso algum dado obrigatório esteja ausente ou inválido.
+O Sistema registra   as alterações e o responsável pelo cadastro no log de auditoria.
+
+H5 | O Médico se autentica   como profissional autorizado, realizando login na plataforma.
+-- | --
+O Sistema valida as   credenciais do Médico e seu vínculo com a instituição de saúde.
+O Médico acessa a   sessão de registros médicos de pacientes.
+O Médico insere o   identificador do paciente (CPF, nome ou número do prontuário) para buscar   seus registros médicos.
+O Sistema retorna os   registros médicos do paciente (exames, laudos, imagens) associados ao médico   ou à instituição.
+O Sistema registra   todos os acessos e alterações nos dados do OpenMRS no log de auditoria da   plataforma.
+O Médico pode   visualizar, baixar ou compartilhar os registros de forma segura, via link   criptografado, se permitido pela política da instituição.
+O Sistema verifica   as permissões de acesso do Médico, garantindo que apenas pacientes vinculados   ao profissional sejam exibidos.
+O Sistema registra   todos os acessos e visualizações de registros médicos no log de auditoria.
+O Sistema notifica o   Médico caso o paciente solicitado não seja encontrado ou o médico não tenha   permissões suficientes para acessar os registros.
