@@ -162,7 +162,7 @@ H6 | Como técnico   hospitalar, eu preciso verificar, atualizar e corrigir poss
 H7 | Como médico, eu   gostaria de fazer um diagnóstico com base nos arquivos de imagens   consultados. | Fazer um   diagnóstico. | Média.
 
 ## Estimativa de Complexidade: Métrica Pontos por Casos de Uso – PUC
-![casos_de_uso](https://github.com/user-attachments/assets/518de420-21d9-4a92-9289-98c271d2491c)
+<img src="https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/blob/main/casos_de_uso.png" alt="Medical Project Sprint 1"/>
 
   | Tipo de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
