@@ -10,3 +10,4 @@
 - 📔 [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 - 📔 [Escopo](https://github.com/Massato01/GestaoDeProjeto/wiki/Escopo)
 - 📔 [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
+- 📔 [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
