@@ -99,3 +99,27 @@ RNF3 | Confiabilidade do   conteúdo das imagens médicas na plataforma.
 RNF4 | Criptografia das   imagens médicas carregadas na plataforma, ao padrão de chaves AES, garantindo   privacidade dos dados.
 RNF5 | Integração com o   sistema OpenMRS.
 RNF6 | Integração com o   serviço de nuvem da Azure.
+
+# Backlog Inicial do Projeto
+ID | Descrição de Histórias | Funcionalidades | Priorização
+-- | -- | -- | --
+H1 | Como técnico   hospitalar, eu posso fazer o upload dos exames, laudos e imagens médicas na   plataforma. | Fazer upload na   nuvem. | Muito Alta.
+H2 | Como técnico   hospitalar, eu posso buscar os pacientes pelo CPF, para associar os exames   respectivos do paciente. | Buscar paciente e   médico. | Muito Alta.
+H3 | Como paciente, eu   gostaria de acessar meu histórico de exames, para visualizar minhas imagens e   laudos. | Visualizar exames. | Alta.
+H4 | Como técnico   hospitalar, eu gostaria de poder registrar os dados de pacientes e médicos. | Registrar dados   médicos. | Alta.
+H5 | Como médico, eu   gostaria de ter acesso aos registros médicos de meus pacientes. | Visualizar dados   médicos. | Muito Alta.
+H6 | Como técnico   hospitalar, eu preciso verificar, atualizar e corrigir possíveis erros nos   dados de usuários. | Atualizar usuários. | Média.
+H7 | Como médico, eu   gostaria de fazer um diagnóstico com base nos arquivos de imagens   consultados. | Fazer um   diagnóstico. | Média.
+
+# Estimativa de Complexidade: Métrica Pontos por Casos de Uso – PUC
+![casos_de_uso](https://github.com/user-attachments/assets/518de420-21d9-4a92-9289-98c271d2491c)
+
+  | Tipo de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+UC   01: Cadastrar Médico e Paciente | 5   (3 + 2) | 1 | 2 | 2 | 10 | 0,5 | 5 | 30 | 4,17
+UC 02:   Fazer Upload de Exame Médico | 5   (3 + 2) | 1 | 1 | 2 | 9 | 0,5 | 4,5 | 30 | 3,75
+UC 03:   Compartilhar Exame Médico | 6   (3 + 2 + 1) | 2 | 1 | 3 | 12 | 0,5 | 6 | 30 | 5
+UC   04: Consultar Exame Médico | 3 | 1 | 1 | 1 | 6 | 0,5 | 3 | 30 | 2,5
+UC   05: Diagnosticar Exame Médico | 3 | 1 | 1 | 2 | 7 | 0,5 | 3.5 | 30 | 2.92
+### > Total PUC's = 18,34
+
