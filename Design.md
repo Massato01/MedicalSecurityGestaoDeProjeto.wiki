@@ -12,7 +12,7 @@ Este documento tem como objetivo consolidar a etapa de design de serviços da En
 
 ## Políticas e SLA’s das Operações dos Serviços
 
-Upload
+### Upload
 * Desempenho
   * Upload deve ser realizado em até 30 segundos.
 * Confiabilidade
@@ -24,7 +24,7 @@ Upload
 * Escalabilidade
   * Suporte para grandes quantidades de arquivos.
 
-Arquivo
+### Arquivo
 * Desempenho
   * Carregamento da imagem para visualização em até 2 segundo.
 * Confiabilidade
@@ -36,7 +36,7 @@ Arquivo
 * Escalabilidade
   * O sistema possui suporte para arquivos de tamanho escalares.
 
-Usuário
+### Usuário
 * Desempenho
   * A criação de novos usuários (pacientes e médicos) deve ser concluída em menos de 2 segundo.
 * Confiabilidade
@@ -46,7 +46,7 @@ Usuário
 * Segurança
   * Dados seguros no OpenMRS.
 
-Validar
+### Validar
 * Desempenho
   * Validação de dados (CPR ou CRM) deve ser realizada em até 2 segundos.
 * Confiabilidade
@@ -54,10 +54,7 @@ Validar
 * Disponibilidade
   * 99,9% de disponibilidade contínua.
 
-
-
-
-Criptografia
+### Criptografia
 * Desempenho
   * Criptografia deve ser realizada em até 3 minuto.
 * Confiabilidade
