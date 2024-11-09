@@ -61,3 +61,15 @@ Este documento tem como objetivo consolidar a etapa de design de serviços da En
   * O algoritmo AES será utilizado, garantindo alta segurança.
 * Disponibilidade
   * 99,9% de disponibilidade contínua.
+
+## Diagrama de Realização de Serviços 
+
+![image](https://github.com/user-attachments/assets/c8f20868-830c-43db-af5e-22336c99dbd8)
+
+![image](https://github.com/user-attachments/assets/a224672b-9844-4e3c-ae45-25bb639b9715)
+
+![image](https://github.com/user-attachments/assets/1f8b7abd-3091-4701-9729-f99df3eb2558)
+
+![image](https://github.com/user-attachments/assets/44e9ea68-2e3a-4cf2-980f-4f1ba1cb9353)
+
+![image](https://github.com/user-attachments/assets/1c2690fc-9156-49b2-88a9-80104e1acf25)
