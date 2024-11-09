@@ -12,7 +12,6 @@
 -  [Suporte](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Suporte)
 - ⛔ [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
 - ⏱️ [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
-- ✅ [Qualidade](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Qualidade)
 - 🔧 [Modelagem](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Modelagem)
 - 🎨 [Design](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Design)
 - 📓 [Análise](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Análise)
