@@ -9,6 +9,7 @@
 - 🔩 [Pesquisa de Reuso](https://github.com/Massato01/GestaoDeProjeto/wiki/Pesquisa-de-Reuso)
 - 🖼️ [Canva](https://github.com/Massato01/GestaoDeProjeto/wiki/Canvas)
 - 📔 [Escopo](https://github.com/Massato01/GestaoDeProjeto/wiki/Escopo)
+-  [Suporte](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Suporte)
 - ⛔ [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
 - ⏱️ [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
 - ✅ [Qualidade](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Qualidade)
