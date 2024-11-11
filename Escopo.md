@@ -1,6 +1,3 @@
-# Escopo do Plano
-O Plano de Gerenciamento de Configuração descreve todas as atividades do Gerenciamento de Controle de Configuração e Mudança que serão executadas durante o ciclo de vida do produto. Suas atividades envolvem identificar a configuração do software, manter sua integridade durante o projeto e controlar sistematicamente as mudanças.
-
 A estrutura de visualização das imagens criptografadas pode ser acessada por:
 Analista de Configuração, responsável por fazer revisões técnicas dos Itens de Configuração (ICs) e solicitar alterações; Gestor de projeto e equipe desenvolvedora, responsável por analisar a solicitação de mudança, e realizar as alterações necessárias nas IC’s.
 
