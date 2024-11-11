@@ -1,3 +1,6 @@
+# Escopo do Plano
+O Plano de Gerenciamento de Configuração descreve todas as atividades do Gerenciamento de Controle de Configuração e Mudança que serão executadas durante o ciclo de vida do produto. Suas atividades envolvem identificar a configuração do software, manter sua integridade durante o projeto e controlar sistematicamente as mudanças.
+
 # Gerência de Configuração de Software
 ## Itens de Configuração
 
