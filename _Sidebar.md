@@ -15,6 +15,6 @@
 - ⛔ [Riscos](https://github.com/Massato01/GestaoDeProjeto/wiki/Riscos)
 - ⏱️ [Cronograma](https://github.com/Massato01/GestaoDeProjeto/wiki/Cronograma)
 - 🔧 [Modelagem](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Modelagem)
-- 🎨 [Design](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Design)
 - 📓 [Análise](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Análise)
-- ✅ [Teste](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Teste)
+- 🎨 [Design](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Design)
+- ✅ [Testes e Métricas de Gerenciamento](https://github.com/Massato01/MedicalSecurityGestaoDeProjeto/wiki/Testes-e-Métricas-de-Gerenciamento)
